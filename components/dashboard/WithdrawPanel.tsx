@@ -365,7 +365,8 @@ useEffect(() => {
                       </div>
                       <div className="flex text-sm text-[#9A9A9A] justify-between items-center">
                           <div>Fee</div>
-                          <div className="font-semibold text-sm text-white">{fee ? `${fee.toFixed(4)} ${selectedVault?. ?? ""}` : `0`}</div>
+                          
+                          <div className="font-semibold text-sm text-white">{fee ? `${fee.toFixed(4)} ${selectedVault?.token ?? ""}` : `0`}</div>
                       </div>
                       <div className="flex text-sm text-[#9A9A9A] justify-between items-center">
                           <div>Rewards</div>
