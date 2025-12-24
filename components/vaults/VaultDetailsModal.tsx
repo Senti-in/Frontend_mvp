@@ -683,7 +683,7 @@ const getRiskColor = (risk : any) => {
           </div>
           <h3 className="text-lg font-semibold text-white mb-2">Success</h3>
           {resultTx && <div className="mb-2"><a href={explorerTxUrl(resultTx)} target="_blank" rel="noreferrer" className="text-xs text-[#A4A4A4] underline">View on Explorer</a></div>}
-          {serverSummary && <div className="mb-2 text-sm text-[#9a9a9a]">You withdrew {serverSummary.total.toFixed(3)} {vault?.token} <br /> Rewards: {serverSummary.rewards?.toFixed(3)} {vault?.token} <br /> Fee:  {serverSummary.fee.toFixed(3)} {vault?.token}</div>}
+          {serverSummary && <div className="mb-2 text-sm text-[#9a9a9a]">You withdrew {serverSummary.total?.toFixed(3) ?? 0} {vault?.token} <br /> Rewards: {serverSummary.rewards?.toFixed(3) ?? 0} {vault?.token} <br /> Fee:  {serverSummary.fee?.toFixed(3) ?? 0} {vault?.token}</div>}
           <div className="flex gap-2 justify-center"><Button text="Return" color="blue" onClick={() => { setSuccessOpen(false); onClose(); }} /></div>
         </div>
       </Modal>
